@@ -23,7 +23,7 @@ Sensor integration
 Real-hardware deployment
 📌 *Coming Soon*
 
-### 🔧 3. [PlatformIO: Arduino Deployment](3.0-PlatformIO:-Arduino-Deployment)
+### 🔧 3. [PlatformIO: Arduino Deployment](3.0-PlatformIO-Arduino-Deployment)
 
 Deploy and test your embedded code for Lipan’s robot arm and wheels using PlatformIO + VSCode.
 
