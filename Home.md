@@ -30,11 +30,11 @@ Deploy and test your embedded code for Lipan’s robot arm and wheels using Plat
 
 Detailed wiring reference between Arduino and PCA9685 for servo control.
 
-### 📸 5. [[Pixy2 Camera Integration Guide](https://github.com/SwollEngineAF/lipan/wiki/5.0-Pixy2-Camera)](https://github.com/SwollEngineAF/lipan/wiki/5.0-Pixy2-Camera)
+### 📸 5. [[Pixy2 Camera Integration Guide](https://github.com/SwollEngineAF/lipan/wiki/5.0-Pixy2-Camera)](Pixy2 Camera Integration Guide)
 
 Integrate and automate object tracking using Pixy2 with Raspberry Pi and Arduino.
 
-### ⚡ 6. [[HW-130 Motor Driver – Arduino Integration Guide](https://github.com/SwollEngineAF/lipan/wiki/6.0-HW%E2%80%90130-Motor-Driver-%E2%80%93-Arduino-Integration-Guide)](https://github.com/SwollEngineAF/lipan/wiki/6.0-HW%E2%80%90130-Motor-Driver-%E2%80%93-Arduino-Integration-Guide)
+### ⚡ 6. [[HW-130 Motor Driver – Arduino Integration Guide](https://github.com/SwollEngineAF/lipan/wiki/6.0-HW%E2%80%90130-Motor-Driver-%E2%80%93-Arduino-Integration-Guide)](HW-130 Motor Driver – Arduino Integration Guide)
 
 Wiring, logic, and example code for using HW-130 with Arduino for DC motor control.
 
